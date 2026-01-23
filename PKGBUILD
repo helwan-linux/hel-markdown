@@ -6,7 +6,7 @@ pkgdesc="A simple markdown editor/viewer built with PyQt5 for Helwan Linux"
 arch=('any')
 url="https://github.com/helwan-linux/hel-markdown"
 license=('MIT')
-depends=('python' 'python-pyqt5' 'python-markdown')
+depends=('python' 'python-pyqt5' 'python-markdown' 'python-markdown-checklist-git')
 source=("$pkgname::git+https://github.com/helwan-linux/hel-markdown.git")
 md5sums=('SKIP')
 
