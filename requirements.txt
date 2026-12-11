@@ -1,0 +1,5 @@
+PyQt5>=5.15
+Markdown>=3.4
+Pygments>=2.10
+# optional, enables MathJax / Mermaid / best PDF export:
+# PyQtWebEngine>=5.15

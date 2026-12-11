@@ -1,9 +1,12 @@
 [Desktop Entry]
-Name=HelwanMark
-Comment=Markdown file editor and viewer
-Exec=python3 /usr/bin/hel-markdown
+Name=HalwanMark
+Name[ar]=حلوان مارك
+Comment=Markdown editor with live preview
+Comment[ar]=محرر Markdown مع معاينة مباشرة
+Exec=hel-markdown %F
 Icon=hel-markdown
 Terminal=false
 Type=Application
 Categories=Utility;TextEditor;Office;
-
+MimeType=text/markdown;text/x-markdown;text/plain;
+StartupNotify=true
